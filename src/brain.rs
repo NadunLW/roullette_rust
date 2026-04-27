@@ -50,10 +50,10 @@ impl Brain for Human {
 
             let action = match buf.trim().to_lowercase().as_str() {
                 "p" | "pull" | "" => Action::Pull,
-                "e" | "peek" | "" => Action::Peek,
-                "c" | "eject" | "" => Action::Eject,
-                "s" | "swap" | "" => Action::Swap,
-                "f" | "fold" | "" => Action::Fold,
+                "e" | "peek"  => Action::Peek,
+                "c" | "eject" => Action::Eject,
+                "s" | "swap" => Action::Swap,
+                "f" | "fold" => Action::Fold,
                 _ => { println!("  ?"); continue;}
             };
 
